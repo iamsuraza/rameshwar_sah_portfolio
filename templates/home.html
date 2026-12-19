@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% load static %}
+
+<section class='hero'>
+    <div class="hero-content">
+        <p class="eyebrow">AI &amp; Data Science Student</p>
+        <h1>Hello, I’m Rameshwar Sah.</h1>
+        <p>I’m building practical skills in data analysis and machine learning through hands-on projects. I’m looking for an opportunity to learn, contribute, and grow with a team.</p>
+    </div>
+
+<img src="{% static "images/p4.jpeg" %}" alt="profile pic">
+</section>
+
+<section class='project'>
+    <h2>Featured Project</h2>
+    <div class='project-grid'>
+        <div class="card">
+
+            <img src="{% static "images/project1.png" %}" alt="project 1">
+            <h3>Portfolio website</h3>
+        </div>
+
+        <div class="card">
+            <img src="{% static "images/project2.jpg" %}" alt="project 2">
+            <h3>Data Analysis</h3>
+        </div>
+
+        <div class="card">
+            <img src="{% static "images/project3.jpg" %}" alt="project 3">
+            <h3>Dashboard</h3>
+        </div>
+
+        <div class="card">
+            <img src="{% static "images/project4.png" %}" alt="project 4">
+            <h3>Power BI</h3>
+        </div>
+    </div>
+</section>
+{% endblock  %}

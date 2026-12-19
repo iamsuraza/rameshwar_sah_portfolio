@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% load static %}
+<h2>Gallery</h2>
+<div class="photo-grid">
+    
+    <div class="photo-card">
+        <img src="{% static "images/p1.jpg" %}" alt="photo 1">
+    </div>
+
+    <div class="photo-card">
+        <img src="{% static "images/p2.jpg" %}" alt="photo 2">
+    </div>
+
+    <div class="photo-card">
+        <img src="{% static "images/p3.jpg" %}" alt="photo 3">
+    </div>
+
+    <div class="photo-card">
+        <img src="{% static "images/p4.jpeg" %}" alt="photo 4">
+    </div>
+
+</div>
+{% endblock  %}
